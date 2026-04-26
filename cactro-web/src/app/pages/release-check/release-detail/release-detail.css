@@ -1,0 +1,64 @@
+.detail-container {
+    padding: 8px;
+}
+
+.detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 14px;
+}
+
+.breadcrumb .link {
+    color: #6c63ff;
+    cursor: pointer;
+}
+
+.detail-card {
+    background: white;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.fields-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.fields-row mat-form-field {
+    flex: 1;
+}
+
+.steps-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.remarks-section label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #444;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.save-row {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.save-btn {
+    background: #6c63ff !important;
+    color: white !important;
+}

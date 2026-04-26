@@ -1,0 +1,47 @@
+<div class="detail-container">
+    <div class="detail-header">
+        <div class="breadcrumb">
+            <span class="link" (click)="onBack.emit()">All releases</span>
+            <mat-icon>chevron_right</mat-icon>
+            <span>{{ release.name }}</span>
+        </div>
+        <button mat-flat-button color="warn" (click)="delete()">
+            <mat-icon>delete</mat-icon> Delete
+        </button>
+    </div>
+
+    <div class="detail-card">
+        <div class="fields-row">
+            <mat-form-field appearance="outline">
+                <mat-label>Release</mat-label>
+                <input matInput [(ngModel)]="name" />
+            </mat-form-field>
+
+            <mat-form-field appearance="outline">
+                <mat-label>Date</mat-label>
+                <input matInput type="date" [(ngModel)]="date" />
+            </mat-form-field>
+        </div>
+
+        <div class="steps-list">
+            @for (step of steps; track step.stepIndex) {
+            <mat-checkbox [(ngModel)]="step.isCompleted">{{ step.stepName }}</mat-checkbox>
+            }
+        </div>
+
+        <div class="remarks-section">
+            <label>Additional remarks / tasks</label>
+            <mat-form-field appearance="outline" style="width:100%">
+                <textarea matInput rows="5" [(ngModel)]="additionalInfo"
+                    placeholder="Please enter any other important notes for the release">
+        </textarea>
+            </mat-form-field>
+        </div>
+
+        <div class="save-row">
+            <button mat-flat-button (click)="save()" class="save-btn">
+                <mat-icon>check</mat-icon> Save
+            </button>
+        </div>
+    </div>
+</div>

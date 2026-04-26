@@ -1,0 +1,91 @@
+[
+  {
+    "ContainingType": "cactro_api.Controllers.ReleasesController",
+    "Method": "GetAll",
+    "RelativePath": "api/Releases",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cactro_api.Controllers.ReleasesController",
+    "Method": "Create",
+    "RelativePath": "api/Releases",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "cactro_api.DTOs.CreateReleaseDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cactro_api.Controllers.ReleasesController",
+    "Method": "GetById",
+    "RelativePath": "api/Releases/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cactro_api.Controllers.ReleasesController",
+    "Method": "Update",
+    "RelativePath": "api/Releases/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "cactro_api.DTOs.UpdateReleaseDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cactro_api.Controllers.ReleasesController",
+    "Method": "Delete",
+    "RelativePath": "api/Releases/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cactro_api.Controllers.ReleasesController",
+    "Method": "Test",
+    "RelativePath": "api/Releases/test",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

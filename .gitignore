@@ -1,0 +1,11 @@
+# Visual Studio
+cactro-api/.vs/
+cactro-api/bin/
+cactro-api/obj/
+
+# Angular
+cactro-web/node_modules/
+cactro-web/dist/
+
+# Environment
+.env

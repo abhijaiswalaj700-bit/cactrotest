@@ -1,0 +1,14 @@
+<div class="app-shell">
+    <header class="app-header">
+        <h1>ReleaseCheck</h1>
+        <p>Your all-in-one release checklist tool</p>
+    </header>
+
+    <main class="app-content">
+        @if (!selectedRelease) {
+            <app-release-list (onView)="onViewRelease($event)" />
+        } @else {
+            <app-release-detail [release]="selectedRelease" (onBack)="onBack()" (onDeleted)="onReleaseDeleted()" />
+        }
+    </main>
+</div>
